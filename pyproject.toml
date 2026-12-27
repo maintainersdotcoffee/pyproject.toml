@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maintainers-coffee-funding-example"
+version = "0.0.0"
+description = "Example Python project URLs for Maintainers Coffee"
+license = "Unlicense"
+
+[project.urls]
+Funding = "https://maintainers.coffee/github/theorderingmachine"
